@@ -1,13 +1,13 @@
-# Jonathan Laughlin
+# Jonathan Laughlin aka jonnyShakes
 
-> _Software Developer · [Your title / specialty here]_
+> _Software Developer · Senior Software Developer and Engineer / specializing in .NET technologies_
 
 <!-- TODO: Replace with your own introduction -->
-Hi, I'm Jonathan. I'm a software developer with **[X] years** of experience building
-**[types of systems / products]** using **[primary languages / stacks]**. I enjoy
+Hi, I'm Jonathan. I'm a software developer with 22 years of experience building
+Web, Mobile, API, and Desktop applications using C#.NET, Visual Basic.NET, Javascript, and SQL database back-ends. I enjoy
 **[what motivates you: solving hard problems, shipping products, mentoring, etc.]**.
 
-📫 **Contact:** [email / LinkedIn / website]
+📫 **Contact:** jwlaughlin@gmail.com | [LinkedIn](https://www.linkedin.com/in/jonathan-laughlin-9b690488) | [GitHub](https://github.com/jonnyshakes)
 
 ---
 
@@ -25,12 +25,12 @@ Hi, I'm Jonathan. I'm a software developer with **[X] years** of experience buil
 
 | | |
 |---|---|
-| **Experience** | [X] years in software development |
-| **Current Role** | [Title] at [Company] |
-| **Languages** | [e.g., C#, Python, TypeScript] |
-| **Frameworks & Tools** | [e.g., .NET, React, Docker] |
-| **Cloud & Infra** | [e.g., Azure, AWS, Kubernetes] |
-| **Location** | [City, State / Remote] |
+| **Experience** | 22 years in software development |
+| **Current Role** | Sr. Software Developer at AnazaoHealth Corporation |
+| **Languages** | C#.NET, Visual Basic.NET, Javascript, SQL |
+| **Frameworks & Tools** | .NET, React, Docker |
+| **Cloud & Infra** | Azure, AWS, Kubernetes |
+| **Location** | Las Vegas, NV - Remote |
 
 ---
 
