@@ -49,7 +49,10 @@ Web, Mobile, API, and Desktop applications using C#.NET, Visual Basic.NET, Javas
 
 <!-- The fun, deep-technical stuff you geek out about -->
 
-- [A technical rabbit hole you love, e.g., compilers, distributed systems, retro hardware]
+- Home Lab:
+	- 24 port 10GbE switch
+	- Linux Ubuntu server running TailScale VPN, Portainer, Docker containers, and Claude Code
+	- Windows Development Laptop with VS Code, Visual Studio, and WSL2
 - [A favorite tool, language feature, or setup detail]
 - [A hot take or obscure fact you enjoy sharing]
 
