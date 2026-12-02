@@ -7,7 +7,7 @@ Hi, I'm Jonathan. I'm a software developer with 22 years of experience building
 Web, Mobile, API, and Desktop applications using C#.NET, Visual Basic.NET, Javascript, and SQL database back-ends. I enjoy
 **[what motivates you: solving hard problems, shipping products, mentoring, etc.]**.
 
-📫 **Contact:** jwlaughlin@gmail.com | [LinkedIn](https://www.linkedin.com/in/jonathan-laughlin-9b690488) | [GitHub](https://github.com/jonnyshakes)
+📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/jonathan-laughlin-9b690488) | [GitHub](https://github.com/jonnyshakes)
 
 ---
 
