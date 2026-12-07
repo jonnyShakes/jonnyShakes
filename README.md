@@ -45,7 +45,7 @@ Web, Mobile, API, and Desktop applications using C#.NET, Visual Basic.NET, Javas
 
 ---
 
-## Nerd Alert
+## Nerd Alert ![Alert Badge] ![Alert Badge]
 
 <!-- The fun, deep-technical stuff you geek out about -->
 
