@@ -58,7 +58,6 @@ Web, Mobile, API, and Desktop applications using C#.NET, Visual Basic.NET, Javas
 		- Client devices connect over an encrypted WireGuard tunnel
 		- Private Docker bridge network routes traffic between web apps, API, and database
 	- Windows Development Laptop with VS Code, Visual Studio, and WSL2
-![networkdiagram](../../../../Downloads/networkdiagram.svg)
 
 - [A favorite tool, language feature, or setup detail]
 - [A hot take or obscure fact you enjoy sharing]
